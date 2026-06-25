@@ -1,0 +1,43 @@
+# Input and output media (folder structure is tracked via .gitkeep)
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# Local working copies of media at project root
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp / verify artifacts
+verify_*.jpg
+*.tmp
